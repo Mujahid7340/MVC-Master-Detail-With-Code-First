@@ -1,0 +1,52 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+}
+
+<div id="msg-holder"></div>
+
+<div class="row" id="form-div">
+    <div class="col-12">
+        <h2 class="display-5">Panjabies</h2>
+        <div class="d-flex justify-content-end">
+            <h4> @Html.ActionLink("Create New", "Create", "Panjabis", new { }, new { @class = "btn btn-info" }) </h4>
+        </div>
+        <div id="table-div">
+            @Html.Action("PanjabiTable")
+        </div>
+    </div>
+</div>
+
+
+
+@section scripts
+{
+    <script src="~/Scripts/jquery-3.7.0.js"></script>
+    <script src="~/Scripts/jquery.unobtrusive-ajax.js"></script>
+    <script>
+        $(document).on("click", "button.show", function () {
+            var showBtn = $(this);
+            var hideBtn = showBtn.next();
+            var trSh = showBtn.closest("tr");
+            var trSt = trSh.next();
+            showBtn.hide();
+            hideBtn.show();
+            trSt.show();
+        });
+        $(document).on("click", "button.hide", function () {
+            var hideBtn = $(this);
+            var showBtn = hideBtn.prev();
+            var trSh = showBtn.closest("tr");
+            var trSt = trSh.next();
+            showBtn.show();
+            hideBtn.hide();
+            trSt.hide();
+        });
+    </script>
+
+}
+
+
+
+
+

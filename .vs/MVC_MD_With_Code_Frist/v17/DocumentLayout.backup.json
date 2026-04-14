@@ -1,0 +1,232 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\mujahid_1288996\\views\\panjabis\\_createform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|solutionrelative:mujahid_1288996\\views\\panjabis\\_createform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\mujahid_1288996\\controllers\\panjabiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|solutionrelative:mujahid_1288996\\controllers\\panjabiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\mujahid_1288996\\views\\panjabis\\_panjabitable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|solutionrelative:mujahid_1288996\\views\\panjabis\\_panjabitable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|d:\\md. mujahid\\m_06_07_mvc-ef\\monthly project\\mvc_md_with_code_frist\\mujahid_1288996\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|solutionrelative:mujahid_1288996\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\mujahid_1288996\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|solutionrelative:mujahid_1288996\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\mujahid_1288996\\views\\panjabis\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|solutionrelative:mujahid_1288996\\views\\panjabis\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\mujahid_1288996\\views\\panjabis\\_editform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|solutionrelative:mujahid_1288996\\views\\panjabis\\_editform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\mujahid_1288996\\views\\panjabis\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|solutionrelative:mujahid_1288996\\views\\panjabis\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\mujahid_1288996\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|solutionrelative:mujahid_1288996\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\mujahid_1288996\\views\\panjabis\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|solutionrelative:mujahid_1288996\\views\\panjabis\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\mujahid_1288996\\models\\dbmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|solutionrelative:mujahid_1288996\\models\\dbmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\mujahid_1288996\\models\\viewmodel\\panjabiinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|solutionrelative:mujahid_1288996\\models\\viewmodel\\panjabiinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\mujahid_1288996\\models\\identitymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C728A655-A83C-4CA0-A58C-A4CBBCAE6168}|Mujahid_1288996\\Mujahid_1288996.csproj|solutionrelative:mujahid_1288996\\models\\identitymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PanjabisController.cs",
+              "DocumentMoniker": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Controllers\\PanjabisController.cs",
+              "RelativeDocumentMoniker": "Mujahid_1288996\\Controllers\\PanjabisController.cs",
+              "ToolTip": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Controllers\\PanjabisController.cs",
+              "RelativeToolTip": "Mujahid_1288996\\Controllers\\PanjabisController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T17:09:36.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Views\\Panjabis\\Index.cshtml",
+              "RelativeDocumentMoniker": "Mujahid_1288996\\Views\\Panjabis\\Index.cshtml",
+              "ToolTip": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Views\\Panjabis\\Index.cshtml",
+              "RelativeToolTip": "Mujahid_1288996\\Views\\Panjabis\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T17:09:46.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_EditForm.cshtml",
+              "DocumentMoniker": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Views\\Panjabis\\_EditForm.cshtml",
+              "RelativeDocumentMoniker": "Mujahid_1288996\\Views\\Panjabis\\_EditForm.cshtml",
+              "ToolTip": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Views\\Panjabis\\_EditForm.cshtml",
+              "RelativeToolTip": "Mujahid_1288996\\Views\\Panjabis\\_EditForm.cshtml",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAACsAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T06:56:16.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Mujahid_1288996\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Mujahid_1288996\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T17:02:59.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_PanjabiTable.cshtml",
+              "DocumentMoniker": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Views\\Panjabis\\_PanjabiTable.cshtml",
+              "RelativeDocumentMoniker": "Mujahid_1288996\\Views\\Panjabis\\_PanjabiTable.cshtml",
+              "ToolTip": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Views\\Panjabis\\_PanjabiTable.cshtml",
+              "RelativeToolTip": "Mujahid_1288996\\Views\\Panjabis\\_PanjabiTable.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T16:52:55.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Mujahid_1288996\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Mujahid_1288996\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T04:08:02.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_CreateForm.cshtml",
+              "DocumentMoniker": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Views\\Panjabis\\_CreateForm.cshtml",
+              "RelativeDocumentMoniker": "Mujahid_1288996\\Views\\Panjabis\\_CreateForm.cshtml",
+              "ToolTip": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Views\\Panjabis\\_CreateForm.cshtml",
+              "RelativeToolTip": "Mujahid_1288996\\Views\\Panjabis\\_CreateForm.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAADwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T18:22:52.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Views\\Panjabis\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Mujahid_1288996\\Views\\Panjabis\\Edit.cshtml",
+              "ToolTip": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Views\\Panjabis\\Edit.cshtml",
+              "RelativeToolTip": "Mujahid_1288996\\Views\\Panjabis\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T06:52:44.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Global.asax.cs",
+              "RelativeDocumentMoniker": "Mujahid_1288996\\Global.asax.cs",
+              "ToolTip": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Global.asax.cs",
+              "RelativeToolTip": "Mujahid_1288996\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T13:18:36.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PanjabiInputModel.cs",
+              "DocumentMoniker": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Models\\ViewModel\\PanjabiInputModel.cs",
+              "RelativeDocumentMoniker": "Mujahid_1288996\\Models\\ViewModel\\PanjabiInputModel.cs",
+              "ToolTip": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Models\\ViewModel\\PanjabiInputModel.cs",
+              "RelativeToolTip": "Mujahid_1288996\\Models\\ViewModel\\PanjabiInputModel.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T17:30:18.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Views\\Panjabis\\Create.cshtml",
+              "RelativeDocumentMoniker": "Mujahid_1288996\\Views\\Panjabis\\Create.cshtml",
+              "ToolTip": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Views\\Panjabis\\Create.cshtml",
+              "RelativeToolTip": "Mujahid_1288996\\Views\\Panjabis\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T17:23:07.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DbModels.cs",
+              "DocumentMoniker": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Models\\DbModels.cs",
+              "RelativeDocumentMoniker": "Mujahid_1288996\\Models\\DbModels.cs",
+              "ToolTip": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Models\\DbModels.cs",
+              "RelativeToolTip": "Mujahid_1288996\\Models\\DbModels.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwAsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T12:42:03.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IdentityModels.cs",
+              "DocumentMoniker": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Models\\IdentityModels.cs",
+              "RelativeDocumentMoniker": "Mujahid_1288996\\Models\\IdentityModels.cs",
+              "ToolTip": "D:\\Md. Mujahid\\M_06_07_MVC-EF\\Monthly Project\\MVC_MD_With_Code_Frist\\Mujahid_1288996\\Models\\IdentityModels.cs",
+              "RelativeToolTip": "Mujahid_1288996\\Models\\IdentityModels.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T12:51:10.089Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

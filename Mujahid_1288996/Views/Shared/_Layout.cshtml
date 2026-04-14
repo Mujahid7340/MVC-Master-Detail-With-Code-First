@@ -1,0 +1,94 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - My ASP.NET Application</title>
+    <link href="~/Content/font-awesome.css" rel="stylesheet" />
+
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+
+    <style>
+        .hero-section {
+            width: 100%;
+            height: 70vh;
+            background-image: url('https://images.unsplash.com/photo-1604014237744-56a2b6c26b1e');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            position: relative;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.5);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            text-align: center;
+        }
+
+            .hero-overlay h1 {
+                font-size: 3rem;
+                font-weight: 700;
+                margin-bottom: 10px;
+            }
+
+            .hero-overlay p {
+                font-size: 1.2rem;
+                letter-spacing: 1px;
+            }
+
+        
+    </style>
+
+
+</head>
+<body>
+    <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-dark bg-success">
+        <div class="container">
+            @Html.ActionLink("ABC Panjabi", "Index", "Home", new { area = "" }, new { @class = "navbar-brand" })
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" title="Toggle navigation" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse d-sm-inline-flex justify-content-between">
+                <ul class="navbar-nav flex-grow-1">
+
+                    <li>@Html.ActionLink("Brands", "Index", "Brands", new { area = "" }, new { @class = "nav-link" })</li>
+                    <li>@Html.ActionLink("Panjabi Model", "Index", "PanjabiModels", new { area = "" }, new { @class = "nav-link" })</li>
+                    <li>@Html.ActionLink("Panjabis", "Index", "Panjabis", new { area = "" }, new { @class = "nav-link" })</li>
+                </ul>
+                @Html.Partial("_LoginPartial")
+            </div>
+        </div>
+    </nav>
+    <div class="container body-content">
+        @RenderBody()
+
+    </div>
+    <footer class="text-center">
+        <p>&copy; @DateTime.Now.Year - Md. Mujahidul Islam</p>
+    </footer>
+
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @RenderSection("scripts", required: false)
+    @RenderSection("styles", required: false)
+
+
+    <script>
+        $(document).on("focus", "button", function (e) {
+            this.blur();
+        });
+    </script>
+
+    
+</body>
+</html>
+
+

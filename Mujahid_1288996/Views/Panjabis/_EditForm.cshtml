@@ -1,0 +1,124 @@
+﻿@model Mujahid_1288996.Models.ViewModel.PanjabiInputModel
+@using( Ajax.BeginForm("Edit", "Panjabis", new { }, new AjaxOptions
+{
+    HttpMethod = "Post",
+    InsertionMode = InsertionMode.Replace,
+    UpdateTargetId = "form-div",
+    OnBegin = "OnBegin",
+    OnSuccess = "onSuccess"
+},
+new { id = "frm", enctype = "multipart/form-data" }) )
+{
+    <h2 class="display-5">Edit Panjabi</h2>
+    @Html.HiddenFor(x => x.PanjabiId)
+    <div class="row mb-2">
+        @Html.LabelFor(x => x.BrandId, new { @class = "col-form-label col-2 text-end" })
+        <div class="col-8">
+            @Html.DropDownListFor(x => x.BrandId, new SelectList(ViewBag.Brands, "BrandId", "BrandName"), "-----Select One-----", new { @class = "form-select form-select-sm" })
+        </div>
+    </div>
+    <div class="row mb-2">
+        @Html.LabelFor(x => x.PanjabiModelId, new { @class = "col-form-label col-2 text-end" })
+        <div class="col-8">
+            @Html.DropDownListFor(x => x.PanjabiModelId, new SelectList(ViewBag.PanjabiModels, "PanjabiModelId", "ModelName"), "-----Select One-----", new { @class = "form-select form-select-sm" })
+        </div>
+    </div>
+    <div class="row mb-2">
+        @Html.LabelFor(x => x.Name, new { @class = "col-form-label col-2 text-end" })
+        <div class="col-8">
+            @Html.TextBoxFor(x => x.Name, new { @class = "form-control form-control-sm" })
+        </div>
+    </div>
+    <div class="row mb-2">
+        @Html.LabelFor(x => x.ManufactureDate, new { @class = "col-form-label col-2 text-end" })
+        <div class="col-8">
+            @Html.TextBoxFor(x => x.ManufactureDate, new { @class = "form-control form-control-sm", type = "date", @Value = DateTime.Today.ToString("yyyy-MM-dd") })
+        </div>
+    </div>
+    <div class="row mb-2">
+        @Html.LabelFor(x => x.Picture, new { @class = "col-form-label col-2 text-end" })
+        <div class="col-8">
+            @Html.TextBoxFor(x => x.Picture, new { @class = "form-control form-control-sm", type = "file" })
+        </div>
+        <div class="col-2">
+            <img src="~/Images/@ViewBag.CurrentPic" style="width:50px;" class="img-thumbnail" />
+        </div>
+    </div>
+    <div class="row mb-2">
+        <div class="col-8 offset-2">
+            <div class="form-check">
+                @Html.CheckBoxFor(x => x.InStock)
+                <label class="form-check-label">
+                    In Stock?
+                </label>
+            </div>
+        </div>
+    </div>
+    <div class="row mb-2">
+        <div class="col-8 offset-2">
+            <div class="d-flex justify-content-end">
+                <h2 class="display-6">Stock</h2>
+                <button class="btn btn-sm" type="submit" name="act" value="add" formnovalidate>+</button>
+            </div>
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>Size</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @for( int i = 0 ; i < Model.Stocks.Count ; i++ )
+                    {
+                        <tr>
+                            <td>
+                                @Html.EnumDropDownListFor(x => Model.Stocks[i].Size, new { @class = "form-select form-select-sm" })
+                                @Html.ValidationMessageFor(x => Model.Stocks[i].Size, "", new { @class = "text-danger" })
+                            </td>
+                            <td>
+                                @Html.TextBoxFor(x => Model.Stocks[i].Price, new { @class = "form-control form-control-sm" })
+                                @Html.ValidationMessageFor(x => Model.Stocks[i].Price, "", new { @class = "text-danger" })
+                            </td>
+                            <td>
+                                @Html.TextBoxFor(x => Model.Stocks[i].Quantity, new { @class = "form-control form-control-sm" })
+                                @Html.ValidationMessageFor(x => Model.Stocks[i].Quantity, "", new { @class = "text-danger" })
+                            </td>
+                            <td>
+                                <button name="act" value="remove_@i" type="submit" class="btn btn-danger btn-sm" formnovalidate>Remove</button>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="row mb-2">
+        <div class="col-4 offset-2">
+            <button type="submit" name="act" value="update" class="btn btn-primary">Update</button>
+        </div>
+    </div>
+
+}
+
+
+
+
+
+@section scripts{
+    <script>
+        var scrollPos = 0;
+
+        function onBegin() {
+            scrollPos = $(window).scrollTop();
+        }
+
+        function onSuccess() {
+            $(window).scrollTop(scrollPos);
+        }
+    </script>
+}
+
+
+
